@@ -11,8 +11,16 @@
       <div class="relative group">
         <div class="absolute inset-0 bg-neon-blue rounded-lg blur-lg opacity-20 group-hover:opacity-40 transition-opacity"></div>
         <div class="relative rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#050505] p-2 z-10">
-          <img src="assets/img/avatar.png" alt="Avatar of Ignasi Ferrés Iglesias" class="w-full h-auto rounded grayscale group-hover:grayscale-0 transition-all duration-500" />
-          
+          <!-- Photo by default; after a long hover it fades to the illustrated avatar -->
+          <div class="relative aspect-[4/3] rounded overflow-hidden">
+            <img src="assets/img/avatar.png" alt="" aria-hidden="true" loading="lazy"
+                 class="absolute inset-0 w-full h-full object-cover" />
+            <img src="assets/img/ignasi-foto.jpg" alt="Ignasi Ferrés Iglesias" width="912" height="684"
+                 class="absolute inset-0 w-full h-full object-cover object-top
+                        [transition:opacity_500ms_ease]
+                        group-hover:opacity-0 group-hover:[transition:opacity_500ms_ease_1200ms]" />
+          </div>
+
           
           <!-- Scanline Effect overlay -->
           <div class="absolute inset-0 z-20 pointer-events-none bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] bg-[length:100%_4px,3px_100%] opacity-30"></div>

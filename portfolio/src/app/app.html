@@ -64,11 +64,14 @@
 
     <!-- Mobile Navigation -->
     @if (menuOpen()) {
-      <ul id="mobile-menu" class="md:hidden border-t border-gray-200 dark:border-dark-border bg-white/95 dark:bg-dark-bg/95 backdrop-blur px-4 py-2 font-mono text-sm tracking-wider">
+      <ul id="mobile-menu" class="md:hidden flex flex-col items-center gap-1 border-t border-gray-200 dark:border-dark-border bg-white/95 dark:bg-dark-bg/95 backdrop-blur px-4 py-3 font-mono text-sm tracking-wider">
         @for (link of navLinks; track link.href) {
-          <li>
+          <li class="w-full max-w-xs">
             <a [href]="link.href" (click)="closeMenu()"
-               class="block py-3 text-gray-700 dark:text-gray-300 hover:text-neon-cyan dark:hover:text-neon-cyan transition-colors">
+               class="block py-3 text-center rounded border border-transparent text-gray-700 dark:text-gray-300 transition-all duration-200
+                      hover:text-neon-cyan hover:border-neon-cyan hover:bg-neon-cyan/10 hover:shadow-[0_0_12px_rgba(0,243,255,0.5)]
+                      focus-visible:text-neon-cyan focus-visible:border-neon-cyan focus-visible:outline-none
+                      active:bg-neon-cyan/20 active:scale-[0.98]">
               {{ langService.translate(link.key)() }}
             </a>
           </li>
