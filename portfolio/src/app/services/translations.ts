@@ -20,6 +20,12 @@ export const TRANSLATIONS = {
 
     // Experience
     EXP_TITLE: 'Experience',
+    EXP_0_ROLE: 'Software Engineer',
+    EXP_0_COMPANY: 'Lafcarr | Early warning systems',
+    EXP_0_PERIOD: 'Jun. 2026 - Sep. 2026',
+    EXP_0_TASK_1: "RAG architecture: high-precision semantic search engine with FastAPI, Qdrant (Vector DB) and SQL Server.",
+    EXP_0_TASK_2: "SaaS Dashboard: centralized admin panel where clients configure, monitor and instantly deploy embeddable AI widgets.",
+    EXP_0_TASK_3: "Project management tool in the style of Jira, connected to Notion.",
     EXP_1_ROLE: 'Web Developer',
     EXP_1_COMPANY: 'Ajuntament Castell - Platja D’aro',
     EXP_1_PERIOD: 'Nov. 2021 - Mar. 2022',
@@ -123,6 +129,12 @@ export const TRANSLATIONS = {
 
     // Experience
     EXP_TITLE: 'Experiencia',
+    EXP_0_ROLE: 'Software Engineer',
+    EXP_0_COMPANY: 'Lafcarr | Sistemas de alerta temprana',
+    EXP_0_PERIOD: 'Jun. 2026 - Sept. 2026',
+    EXP_0_TASK_1: "Arquitectura RAG: motor de búsqueda semántica de alta precisión con FastAPI, Qdrant (Vector DB) y SQL Server.",
+    EXP_0_TASK_2: "SaaS Dashboard: panel de administración centralizado para que los clientes configuren, monitoricen y desplieguen al instante widgets de IA inyectables.",
+    EXP_0_TASK_3: "Herramienta de gestión de proyectos tipo Jira, conectada con Notion.",
     EXP_1_ROLE: 'Desarrollador Web',
     EXP_1_COMPANY: 'Ajuntament Castell - Platja D’aro',
     EXP_1_PERIOD: 'Nov. 2021 - Mar. 2022',
